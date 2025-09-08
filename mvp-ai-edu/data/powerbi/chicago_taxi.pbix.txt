@@ -1,0 +1,3 @@
+# Archivo base para laboratorio Power BI - Supply Chain & Operaciones
+# Este archivo debe ser reemplazado por el .pbix real generado en Power BI
+# Ejemplo: Chicago_Taxi.pbix

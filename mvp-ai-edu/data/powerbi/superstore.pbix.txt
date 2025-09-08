@@ -1,0 +1,3 @@
+# Archivo base para laboratorio Power BI - Finanzas y Ventas
+# Este archivo debe ser reemplazado por el .pbix real generado en Power BI
+# Ejemplo: Superstore.pbix

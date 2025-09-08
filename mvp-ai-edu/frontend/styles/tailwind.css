@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Configuración base para modo oscuro */
+@layer base {
+  html {
+    @apply dark;
+  }
+  
+  body {
+    @apply bg-dark text-light font-tech;
+  }
+}
+
+/* Animaciones personalizadas y utilidades */
+@layer utilities {
+  .animate-gradient {
+    animation: gradientMove 8s ease-in-out infinite;
+    background-size: 200% 200%;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 1.5s ease;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+  
+  /* Keyframes para animaciones */
+  @keyframes gradientMove {
+    0%, 100% { 
+      background-position: 0% 50%; 
+    }
+    50% { 
+      background-position: 100% 50%; 
+    }
+  }
+  
+  @keyframes fadeIn {
+    from { 
+      opacity: 0; 
+      transform: translateY(30px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+  
+  @keyframes glow {
+    from {
+      box-shadow: 0 0 5px currentColor;
+    }
+    to {
+      box-shadow: 0 0 20px currentColor, 0 0 30px currentColor;
+    }
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Componentes personalizados */
+@layer components {
+  .btn-glow {
+    @apply relative overflow-hidden transition-all duration-300 hover:scale-105;
+  }
+  
+  .btn-glow::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-accentPurple to-accentOrange opacity-0 transition-opacity duration-300;
+  }
+  
+  .btn-glow:hover::before {
+    @apply opacity-20;
+  }
+  
+  .card-neon {
+    @apply bg-dark/80 backdrop-blur-sm border border-accentPurple/30 shadow-glowPurple;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-accentPurple via-accentOrange to-accentRed bg-clip-text text-transparent;
+  }
+}

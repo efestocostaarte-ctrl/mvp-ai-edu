@@ -1,0 +1,28 @@
+# Node
+node_modules/
+.next/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Otros
+.idea/
+*.swp
